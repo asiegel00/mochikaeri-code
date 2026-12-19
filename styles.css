@@ -6,20 +6,19 @@ img{
     max-width: 100%;
 }
 header{
-    justify-content: space-around;
-    padding: 1rem;
     background-color: #fbfbf1;
     color: #306546;
 }
 header img{
-    max-width: 50%;
-    display: flex;
-    align-items: center;
-    padding: 1rem;
+    width: 50%;
+    display: inline-block;
 }
 header nav a{
     color:#306546;
     text-decoration: none;
+    display: inline-block;
+    justify-content: space-around;
+    padding: 1rem;
 }
 header nav a:hover{
     color: #79957f;
@@ -27,11 +26,24 @@ header nav a:hover{
 footer{
     background-color: #fbfbf1;
 }
-footer img{
-    max-width: 50%;
+footer a img{
+    max-width: 10%;
+
 }
 main img{
-    max-width: 100%;
+    max-width: 50%;
+    display: flex;
+    align-items: flex-end;
+}
+main a{
+    text-decoration: none;
+    color:#306546;
+}
+main a:hover{
+    color: #79957f;
+}
+a img{
+    max-width: 50%;
 }
 h1{
     color: #306546;
@@ -47,6 +59,9 @@ p{
 }
 td{
     color: #79957f;
+}
+td img{
+    max-width: 50%;
 }
 th{
     color: #306546;
