@@ -1,0 +1,51 @@
+body{
+    font-family: 'Lexend Deca', 'sans-serif';
+    margin: 1rem;
+}
+img{
+    max-width: 100%;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    background-color: #fbfbf1;
+    color: #306546;
+}
+header img{
+    max-width: 50%;
+    align-items: center;
+    padding: 1rem;
+}
+footer{
+    background-color: #fbfbf1;
+}
+footer img{
+    max-width: 50%;
+}
+main img{
+    max-width: 100%;
+}
+h1{
+    color: #306546;
+}
+h2{
+    color: #306546;
+}
+h3{
+    color: #306546;
+}
+p{
+    color: #79957f;
+}
+td{
+    color: #79957f;
+}
+th{
+    color: #306546;
+}
+form{
+    padding: 1rem;
+    position: relative;
+}
