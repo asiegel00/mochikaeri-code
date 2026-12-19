@@ -6,17 +6,23 @@ img{
     max-width: 100%;
 }
 header{
-    display: flex;
     justify-content: space-around;
-    align-items: center;
     padding: 1rem;
     background-color: #fbfbf1;
     color: #306546;
 }
 header img{
     max-width: 50%;
+    display: flex;
     align-items: center;
     padding: 1rem;
+}
+header nav a{
+    color:#306546;
+    text-decoration: none;
+}
+header nav a:hover{
+    color: #79957f;
 }
 footer{
     background-color: #fbfbf1;
